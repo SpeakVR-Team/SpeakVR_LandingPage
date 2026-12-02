@@ -19,6 +19,8 @@
    </a>
    <span id="welcome">
    </span>
+   <button class="secondary" id="open-history" type="button">Historial de prácticas</button>
+   <button class="secondary" id="open-progress" type="button">Mi progreso</button>
    <button class="secondary" id="logout">
     Cerrar sesión
    </button>
@@ -77,6 +79,7 @@
         Reducir muletillas
        </option>
       </select>
+      <button class="secondary" id="cancel-setup" type="button">Limpiar configuración</button>
       <button class="button" type="submit">
        Continuar →
       </button>
@@ -114,6 +117,7 @@
       </div>
      </fieldset>
      <div class="actions">
+      <button class="secondary" id="cancel-scenario" type="button">Cancelar práctica</button>
       <button class="secondary" id="back">
        Atrás
       </button>
@@ -129,7 +133,7 @@
      <p id="session-title">
      </p>
      <div class="timerline">
-      <span class="live">
+      <span class="live" id="session-state" role="status">
        ● EN PRÁCTICA
       </span>
       <strong id="clock" role="timer">
@@ -146,6 +150,7 @@
      <p>
       Expón en voz alta como si estuvieras frente a tu audiencia.
      </p>
+     <button class="secondary" id="pause" type="button">Pausar</button>
      <button class="button" id="finish">
       Finalizar práctica
      </button>
@@ -166,14 +171,35 @@
      </h3>
      <ul id="recommendations">
      </ul>
+     <p id="save-status" role="status"></p>
+     <button class="secondary" id="results-history" type="button">Ver historial</button>
      <button class="button" id="reset">
       Volver al inicio
      </button>
     </div>
-   </section>
+    <div class="panel" id="history" hidden>
+     <h3 tabindex="-1">Historial de prácticas</h3>
+     <p>Consulta tus exposiciones anteriores y sus resultados.</p>
+     <p class="notice">Historial local de demostración: se guarda en este navegador y no está asociado a una cuenta real.</p>
+     <p id="history-status" role="status"></p>
+     <div id="history-list" class="history-list"></div>
+     <button class="button" id="history-back" type="button">Volver a la práctica</button>
+    </div>
+    <div class="panel" id="history-detail" hidden>
+     <h3 tabindex="-1">Detalle de práctica</h3>
+     <p id="detail-topic"></p><p id="detail-meta"></p>
+     <div class="metrics" id="detail-metrics"></div>
+     <p class="notice">Solo el tiempo es medido. Los demás indicadores son ejemplos simulados.</p>
+     <h3>Recomendaciones</h3><ul id="detail-tips"></ul>
+     <button class="secondary" id="detail-back" type="button">Volver al historial</button>
+    </div>
+   <div class="panel" id="progress-panel" hidden>
+<h3 tabindex="-1">Mi progreso</h3><p class="notice">Resumen de prácticas locales. Solo se mide el tiempo; no se evalúa la voz.</p><div class="metrics" id="progress-metrics"></div><h3>Duración de las últimas prácticas</h3><div id="progress-chart"></div><button class="secondary" id="progress-back" type="button">Volver</button></div>
+<dialog id="finish-dialog" aria-labelledby="finish-title"><h3 id="finish-title">¿Finalizar práctica?</h3><p>Se guardará el tiempo y se mostrarán los resultados demostrativos.</p><div class="actions"><button class="secondary" id="keep-going" type="button">Continuar práctica</button><button class="button" id="confirm-finish" type="button">Finalizar y guardar</button></div></dialog>
+</section>
   </main>
   <footer>
-   SpeakVR · Sprint 1
+   SpeakVR
   </footer>
  </body>
 </html>
