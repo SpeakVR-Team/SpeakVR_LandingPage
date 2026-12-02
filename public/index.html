@@ -1,161 +1,220 @@
 <!DOCTYPE html>
 <html lang="es">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width,initial-scale=1" name="viewport"/>
-  <title>
-   SpeakVR
-  </title>
-  <link href="assets/styles/styles.css" rel="stylesheet"/>
- </head>
- <body>
-  <header>
-   <nav>
-    <div class="logo">
-     <img alt="Logo de SpeakVR" src="assets/images/logosp.png"/>
-     <h2>
-      SpeakVR
-     </h2>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="SpeakVR: practica tus exposiciones, desarrolla tu confianza y consulta tu progreso en escenarios académicos simulados.">
+    <title>SpeakVR | Habla con confianza</title>
+    <link rel="icon" href="assets/images/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/styles/styles.css">
+    <script src="assets/scripts/landing.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#inicio">Saltar al contenido</a>
+
+<header class="header">
+    <nav class="wrap nav" aria-label="Navegación principal">
+        <a class="brand" href="#inicio">
+            <img src="assets/images/logosp.png">
+            Speak<span>VR</span>
+        </a>
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">☰</button>
+        <div id="menu" class="menu">
+            <a href="#inicio">Inicio</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#beneficios">Beneficios</a>
+            <a href="#como-funciona">Cómo funciona</a>
+            <a href="#testimonios">Testimonios</a>
+            <a href="#contactos">Contacto</a>
+            <a class="btn primary" href="login.html">Iniciar sesión</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section id="inicio" class="hero">
+        <div class="wrap split">
+            <div>
+                <span class="eyebrow">TU VOZ. TU CONFIANZA.</span>
+                <h1>Habla con <span>confianza.</span></h1>
+                <p>Practica tus exposiciones y mejora tu comunicación mediante experiencias de simulación inspiradas en la realidad virtual.</p>
+                <div class="buttons">
+                    <a class="btn primary" href="login.html">Comenzar ahora <span aria-hidden="true">→</span></a>
+                    <a class="btn outline" href="#como-funciona">Cómo funciona</a>
+                </div>
+                <p class="small">Para estudiantes escolares y universitarios.</p>
+            </div>
+            <div class="hero-media">
+                <img src="assets/images/Inicio.png">
+                <div class="media-label">
+                    <i class="fa-solid fa-headset" aria-hidden="true"></i> Practica a tu ritmo
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="nosotros" class="section">
+        <div class="wrap split reveal">
+            <img class="about-img" loading="lazy" src="assets/images/nosotros.jpg">
+            <div>
+                <span class="eyebrow">CONÓCENOS</span>
+                <h2>¿Qué es SpeakVR?</h2>
+                <p>SpeakVR es una propuesta de aplicación móvil que ayuda a estudiantes escolares y universitarios a desarrollar sus habilidades de comunicación oral mediante experiencias inmersivas.</p>
+                <p>Practica tus exposiciones, desarrolla tu confianza y prepárate para hablar frente a cualquier público.</p>
+                <a class="text-link" href="#beneficios">Descubre los beneficios →</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="beneficios" class="section tinted">
+        <div class="wrap">
+            <div class="section-head reveal">
+                <span class="eyebrow">DISEÑADO PARA TI</span>
+                <h2>¿Por qué elegir SpeakVR?</h2>
+                <p>Herramientas para preparar tu próxima exposición.</p>
+            </div>
+            <div class="cards">
+                <article class="card reveal">
+                    <img loading="lazy" src="assets/images/practica.webp" alt="Aula simulada">
+                    <div class="card-body">
+                        <i class="fa-solid fa-headset" aria-hidden="true"></i>
+                        <h3>Practica en escenarios virtuales</h3>
+                        <p>Experimenta presentaciones en aulas y auditorios simulados.</p>
+                    </div>
+                </article>
+                <article class="card reveal">
+                    <img loading="lazy" src="assets/images/beneficios.jpg">
+                    <div class="card-body">
+                        <i class="fa-solid fa-microphone" aria-hidden="true"></i>
+                        <h3>Gana confianza</h3>
+                        <p>Desarrolla seguridad al hablar en público mediante la práctica constante.</p>
+                    </div>
+                </article>
+                <article class="card reveal">
+                    <img loading="lazy" src="assets/images/progreso.webp">
+                    <div class="card-body">
+                        <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+                        <h3>Observa tu progreso</h3>
+                        <p>Consulta tu historial y las estadísticas de tus prácticas.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="como-funciona" class="section">
+        <div class="wrap">
+            <div class="section-head reveal">
+                <span class="eyebrow">EMPIEZA HOY</span>
+                <h2>Tu próxima exposición en 3 pasos</h2>
+            </div>
+            <div class="cards steps">
+                <article class="reveal">
+                    <span>01</span>
+                    <h3>Configura tu práctica</h3>
+                    <p>Elige un tema, duración y escenario académico.</p>
+                </article>
+                <article class="reveal">
+                    <span>02</span>
+                    <h3>Realiza tu exposición</h3>
+                    <p>Practica frente a una audiencia simulada y controla tu tiempo.</p>
+                </article>
+                <article class="reveal">
+                    <span>03</span>
+                    <h3>Consulta tus resultados</h3>
+                    <p>Revisa el historial y las recomendaciones de la demostración.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonios" class="section tinted">
+        <div class="wrap">
+            <div class="section-head reveal">
+                <span class="eyebrow">EXPERIENCIAS</span>
+                <h2>Lo que buscan nuestros estudiantes</h2>
+                <p>Testimonios ilustrativos del prototipo, no reseñas verificadas.</p>
+            </div>
+            <div class="cards">
+                <article class="quote reveal">
+                    <span class="stars" aria-label="Cinco estrellas ilustrativas">★★★★★</span>
+                    <blockquote>“SpeakVR me permite practicar mis exposiciones y sentirme más preparado.”</blockquote>
+                    <div class="person">
+                        <span class="avatar">EU</span>
+                        <div>
+                            <strong>Estudiante universitario</strong>
+                            <small>Perfil ilustrativo</small>
+                        </div>
+                    </div>
+                </article>
+                <article class="quote reveal">
+                    <span class="stars" aria-label="Cinco estrellas ilustrativas">★★★★★</span>
+                    <blockquote>“Me gusta poder practicar en escenarios virtuales antes de presentar en clase.”</blockquote>
+                    <div class="person">
+                        <span class="avatar">EE</span>
+                        <div>
+                            <strong>Estudiante escolar</strong>
+                            <small>Perfil ilustrativo</small>
+                        </div>
+                    </div>
+                </article>
+                <article class="quote reveal">
+                    <span class="stars" aria-label="Cinco estrellas ilustrativas">★★★★★</span>
+                    <blockquote>“Es una buena forma de mejorar mi confianza al hablar frente a otras personas.”</blockquote>
+                    <div class="person">
+                        <span class="avatar">EU</span>
+                        <div>
+                            <strong>Estudiante universitario</strong>
+                            <small>Perfil ilustrativo</small>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="contactos" class="section">
+        <div class="wrap cta reveal">
+            <h2>¡Es momento de hacerte escuchar!</h2>
+            <p>Practica tus exposiciones y desarrolla tu confianza con SpeakVR.</p>
+            <div class="buttons">
+                <a class="btn white" href="login.html">Comenzar ahora →</a>
+                <a class="btn light-outline" href="register.html">Crear cuenta</a>
+            </div>
+            <small>Demo web 2D: no requiere visor VR ni analiza tu voz.</small>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="wrap footer-grid">
+        <div>
+            <a class="brand" href="#inicio">
+                <img src="assets/images/logosp.png">
+                Speak<span>VR</span>
+            </a>
+            <p>Practica hoy. Comunica con confianza.</p>
+        </div>
+        <div>
+            <h3>Explora</h3>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#beneficios">Beneficios</a>
+            <a href="#como-funciona">Cómo funciona</a>
+        </div>
+        <div>
+            <h3>Proyecto</h3>
+            <a href="login.html">Iniciar sesión</a>
+            <a href="register.html">Registrarse</a>
+            <a href="https://github.com/SpeakVR-Team/SpeakVR_LandingPage">
+                <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+            </a>
+        </div>
     </div>
-    <ul>
-     <li>
-      <a href="#inicio">
-       Inicio
-      </a>
-     </li>
-     <li>
-      <a href="#nosotros">
-       Nosotros
-      </a>
-     </li>
-     <li>
-      <a href="#beneficios">
-       Beneficios
-      </a>
-     </li>
-     <li>
-      <a href="#testimonios">
-       Testimonios
-      </a>
-     </li>
-     <li>
-      <a href="#contactos">
-       Contactos
-      </a>
-     </li>
-     <li>
-      <a href="login.html">
-       Iniciar sesión
-      </a>
-     </li>
-    </ul>
-   </nav>
-  </header>
-  <main>
-   <section id="inicio">
-    <h1>
-     Habla con confianza
-    </h1>
-    <p>
-     Practica tus exposiciones y mejora tu comunicacion mediante realidad virtual.
-    </p>
-    <img alt="Realidad virtual" src="assets/images/Inicio.png"/>
-    <a href="login.html">
-     Comenzar ahora
-    </a>
-   </section>
-   <section id="nosotros">
-    <div class="about-content">
-     <h2>
-      Que es SpeakVR?
-     </h2>
-     <p>
-      SpeakVR es una aplicacion movil que permite a estudiantes escolares y universitarios mejorar sus habilidades de comunicacion oral mediante experiencias inmersivas de realidad virtual.
-     </p>
-     <img alt="Nosotros" src="assets/images/nosotros.jpg"/>
-     <p>
-      Practica tus exposiciones, desarrolla tu confianza y preparate para hablar frente a cualquier publico.
-     </p>
-    </div>
-   </section>
-   <section id="beneficios">
-    <h2>
-     Por que elegir SpeakVR?
-    </h2>
-    <div class="cards">
-     <div class="card">
-      <h3>
-       Practica en VR
-      </h3>
-      <p>
-       Experimenta presentaciones en escenarios virtuales como aulas y auditorios.
-      </p>
-      <img alt="Practica" src="assets/images/practica.webp"/>
-     </div>
-     <div class="card">
-      <h3>
-       Gana confianza
-      </h3>
-      <p>
-       Mejora tu seguridad al hablar en publico mediante la practica constante.
-      </p>
-      <img alt="Beneficios" src="assets/images/beneficios.jpg"/>
-     </div>
-     <div class="card">
-      <h3>
-       Observa tu progreso
-      </h3>
-      <p>
-       Consulta tus estadisticas y conoce tu evolucion en cada practica.
-      </p>
-      <img alt="Progreso" src="assets/images/progreso.webp"/>
-     </div>
-    </div>
-   </section>
-   <section id="testimonios">
-    <h2>
-     Lo que opinan nuestros estudiantes
-    </h2>
-    <div class="testimonios-container">
-     <div class="testimonio">
-      <p>
-       “SpeakVR me permite practicar mis exposiciones y sentirme mas preparado.”
-      </p>
-      <h3>
-       Estudiante universitario
-      </h3>
-     </div>
-     <div class="testimonio">
-      <p>
-       “Me gusta poder practicar en escenarios virtuales antes de presentar en clase.”
-      </p>
-      <h3>
-       Estudiante escolar
-      </h3>
-     </div>
-     <div class="testimonio">
-      <p>
-       “Es una buena forma de mejorar mi confianza al hablar frente a otras personas.”
-      </p>
-      <h3>
-       Estudiante universitario
-      </h3>
-     </div>
-    </div>
-   </section>
-   <section id="contactos">
-    <div class="cta-content">
-     <h2>
-      Es momento de hacerte escuchar!
-     </h2>
-     <p>
-      Supera tus inseguridades, practica tus exposiciones y desarrolla tu confianza con SpeakVR.
-     </p>
-     <a class="cta-button" href="login.html">
-      Comenzar ahora
-     </a>
-    </div>
-   </section>
-  </main>
- </body>
+    <div class="wrap footer-bottom">© 2026 SpeakVR · Proyecto UPC – IHC y Tecnologías Móviles</div>
+</footer>
+</body>
 </html>
