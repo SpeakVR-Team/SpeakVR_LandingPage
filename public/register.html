@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   SpeakVR | Registrarse
+  </title>
+  <link href="assets/styles/app.css" rel="stylesheet"/>
+  <script defer="" src="assets/scripts/auth.js">
+  </script>
+ </head>
+ <body data-page="register">
+  <header>
+   <a class="brand" href="index.html">
+    SpeakVR
+   </a>
+   <a href="index.html">
+    Volver a la Landing
+   </a>
+  </header>
+  <main class="auth">
+   <section class="panel">
+    <h1>
+     Registrarse
+    </h1>
+    <p class="notice">
+     Acceso demostrativo. Usa datos ficticios. No se verifica ni guarda la contraseña; no existe una cuenta real.
+    </p>
+    <form id="auth-form">
+     <label for="name">
+      Nombre de demostración
+     </label>
+     <input id="name" maxlength="60" placeholder="Estudiante" required=""/>
+     <label for="email">
+      Correo de prueba
+     </label>
+     <input id="email" placeholder="demo@example.com" required="" type="email"/>
+     <label for="password">
+      Contraseña de prueba
+     </label>
+     <input id="password" minlength="6" placeholder="Mínimo 6 caracteres" required="" type="password"/>
+     <button class="button" type="submit">
+      Registrarse
+     </button>
+    </form>
+    <p id="auth-error" role="alert">
+    </p>
+    <p>
+     <a href="login.html">
+      Iniciar sesión
+     </a>
+    </p>
+   </section>
+  </main>
+ </body>
+</html>
